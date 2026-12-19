@@ -1,0 +1,38 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+.DS_Store
+npm-debug.log*
+*.tsbuildinfo
+
+# Local secrets and credentials
+!.env.example
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local development
+.vercel
+.turbo
+coverage
+playwright-report
+test-results
+
+# Backups and temporary files
+*.bak
+*.old
+*.tmp
+*.log
+
+# Project backup files
+*.backup
+*.backup-*
+*.antes-*.backup
+
+# Supabase local temporary files
+supabase/.temp/
